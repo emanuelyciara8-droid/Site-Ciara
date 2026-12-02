@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Askeladd — um conto melancólico sobre encontros, memória e liberdade.">
+    <meta name="theme-color" content="#171416">
+    <title>Askeladd — Um conto melancólico</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topbar">
+        <a class="brand" href="#inicio" aria-label="Askeladd — início">A<span>.</span></a>
+
+        <nav class="navigation" id="mainNavigation" aria-label="Navegação principal">
+            <a href="#historia">A história</a>
+            <a href="#personagens">Personagens</a>
+            <a href="#frase">Fragmento</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">
+            Luz baixa
+        </button>
+    </header>
+
+    <main id="conteudo">
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <p class="eyebrow">Um conto sobre o que permanece</p>
+                <span class="hero-ornament" aria-hidden="true">✿</span>
+                <h1 id="hero-title">Aske<span>ladd</span></h1>
+                <div class="title-divider" aria-hidden="true"><span></span><i>◆</i><span></span></div>
+                <p class="hero-subtitle">
+                    Há encontros que florescem<br>
+                    mesmo depois da despedida.
+                </p>
+                <a href="#historia" class="enter-link">
+                    Entrar no jardim <span aria-hidden="true">↓</span>
+                </a>
+            </div>
+            <div class="hero-footer" aria-hidden="true">
+                <span>Uma história em três atos</span>
+                <span>✧</span>
+                <span>Memória &amp; silêncio</span>
+            </div>
+        </section>
+
+        <section class="intro section" id="historia" aria-labelledby="story-title">
+            <div class="section-heading">
+                <p class="section-kicker">I — O jardim</p>
+                <h2 id="story-title">Uma janela.<br>Um jardim.<br><em>Um último voo.</em></h2>
+            </div>
+
+            <div class="intro-copy">
+                <p>
+                    Em uma mansão esquecida, Zulema sonhava com o mundo que existia
+                    além de sua janela. Do outro lado, um jardim silencioso guardava
+                    um encontro que mudaria sua vida.
+                </p>
+                <p>
+                    Ali, entre a melancolia e a beleza passageira, ela conheceria
+                    Askeladd, um velho dragão que carregava nas escamas a memória
+                    de muitos céus.
+                </p>
+                <span class="small-ornament" aria-hidden="true">❧</span>
+            </div>
+        </section>
+
+        <section class="visual-break" aria-label="Fragmento da história">
+            <div class="visual-break-inner">
+                <span class="break-line" aria-hidden="true"></span>
+                <p>“O céu estava cinzento,<br>mas aquilo era o suficiente.”</p>
+                <span class="break-caption">Um instante antes da mudança</span>
+            </div>
+        </section>
+
+        <section class="characters section" id="personagens" aria-labelledby="characters-title">
+            <div class="section-heading centered-heading">
+                <p class="section-kicker">II — Os personagens</p>
+                <h2 id="characters-title">Duas almas,<br><em>um mesmo destino.</em></h2>
+                <p class="section-intro">Duas existências distantes que, por um breve momento, encontraram abrigo uma na outra.</p>
+            </div>
+
+            <div class="character-grid">
+                <article class="character-card">
+                    <span class="character-number">01 / A garota</span>
+                    <h3>Zulema</h3>
+                    <p>
+                        Uma jovem que passou tempo demais olhando o mundo de longe.
+                        Seu desejo era sentir o vento, caminhar entre as flores e
+                        experimentar a liberdade.
+                    </p>
+                    <em>A chama que ainda queria viver.</em>
+                </article>
+
+                <article class="character-card">
+                    <span class="character-number">02 / O dragão</span>
+                    <h3>Askeladd</h3>
+                    <p>
+                        Antigo como as pedras e coberto de musgo, Askeladd guarda
+                        lembranças de céus distantes. Sua serenidade nasce de uma
+                        vida bem vivida.
+                    </p>
+                    <em>A memória de todos os voos.</em>
+                </article>
+            </div>
+        </section>
+
+        <section class="quote-section section" id="frase" aria-labelledby="quote-title">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <blockquote id="quote-title">
+                Há beleza até mesmo nas coisas que não podem ficar.
+            </blockquote>
+            <p class="quote-caption">Um fragmento do jardim</p>
+        </section>
+
+        <section class="ending section" aria-labelledby="ending-title">
+            <p class="section-kicker">III — Depois da chuva</p>
+            <h2 id="ending-title">Algumas despedidas<br><em>também criam raízes.</em></h2>
+            <p>
+                O jardim continua. As flores caem devagar. E, entre os galhos,
+                permanece a lembrança de um voo que jamais será esquecido.
+            </p>
+            <a href="#inicio" class="back-link">Voltar ao início <span aria-hidden="true">↑</span></a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <span class="footer-title">ASKELADD</span>
+        <p>Feito de silêncio, memória e flores - Criado por Ciara Emanuely</p>
+        <span class="footer-flower" aria-hidden="true">✿</span>
+    </footer>
+</body>
+</html>
